@@ -1,14 +1,14 @@
-import Container from 'react-bootstrap/Container'
-import Navbar from 'react-bootstrap/Navbar'
+import Container from 'react-bootstrap/Container';
+import Navbar from 'react-bootstrap/Navbar';
 
 export default function Header() {
-  return (
-    <Navbar bg="primary" variant="dark" expand="lg">
-      <Container>
-        <Navbar.Brand href="/login" className="brand-dymocks">
-          Dymocks Penrith
-        </Navbar.Brand>
-      </Container>
-    </Navbar>
-  )
+    return (
+        <Navbar bg="primary" variant="dark" expand="lg">
+            <Container>
+                <Navbar.Brand href="/login" className="brand-dymocks">
+                    SMS App
+                </Navbar.Brand>
+            </Container>
+        </Navbar>
+    );
 }

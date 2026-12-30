@@ -25,7 +25,7 @@ export default function AppLayout({ username }: AppLayoutProps) {
       <Navbar bg="primary" variant="dark" expand="lg">
         <Container>
           <Navbar.Brand href="/app" className="brand-dymocks">
-            Dymocks Penrith
+            SMS App
           </Navbar.Brand>
           <div className="ms-auto d-flex align-items-center gap-3">
             <Navbar.Text className="text-white">
